@@ -1,0 +1,6 @@
+{
+  "name": "Al-Noor Clock",
+  "description": "A beautiful, professional clock app with local prayer times (Azan) and location-based calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
